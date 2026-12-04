@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copy-Trade Reality Check — Free tool that tests the viral Grok…</title>
+<meta name="description" content="Free tool that tests the viral Grok copy-trading pitch with math. Screening a wallet past record does not predict future profit. Connects to no wallet, places…">
+<link rel="canonical" href="https://warboy176.github.io/copy-trade-reality-check/">
+<meta name="robots" content="index, follow">
+<meta name="author" content="warboy176">
+<meta name="keywords" content="copy-trading, cryptocurrency, financial-literacy, memecoin, monte-carlo-simulation, python, survivorship-bias, trading">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="warboy176 projects">
+<meta property="og:title" content="Copy-Trade Reality Check — Free tool that tests the viral Grok…">
+<meta property="og:description" content="Free tool that tests the viral Grok copy-trading pitch with math. Screening a wallet past record does not predict future profit. Connects to no wallet, places…">
+<meta property="og:url" content="https://warboy176.github.io/copy-trade-reality-check/">
+<meta property="og:image" content="https://warboy176.github.io/copy-trade-reality-check/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Copy-Trade Reality Check — Free tool that tests the viral Grok…">
+<meta name="twitter:description" content="Free tool that tests the viral Grok copy-trading pitch with math. Screening a wallet past record does not predict future profit. Connects to no wallet, places…">
+<meta name="twitter:image" content="https://warboy176.github.io/copy-trade-reality-check/cover.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "copy-trade-reality-check", "description": "Free tool that tests the viral Grok copy-trading pitch with math. Screening a wallet past record does not predict future profit. Connects to no wallet, places…", "url": "https://warboy176.github.io/copy-trade-reality-check/", "codeRepository": "https://github.com/warboy176/copy-trade-reality-check", "author": {"@type": "Person", "name": "warboy176", "url": "https://github.com/warboy176"}, "keywords": "copy-trading, cryptocurrency, financial-literacy, memecoin, monte-carlo-simulation, python, survivorship-bias, trading", "image": "https://warboy176.github.io/copy-trade-reality-check/cover.png"}</script>
+<style>:root{--bg:#fbfbfa;--fg:#1d2125;--muted:#5b636b;--line:#e3e5e8;--card:#ffffff;--accent:#1f6f5c;--code:#f2f3f4}
+@media (prefers-color-scheme: dark){:root{--bg:#121416;--fg:#e6e8ea;--muted:#a2a9b0;--line:#2a2f34;--card:#1a1d20;--accent:#6fd3b8;--code:#1e2226}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.top nav{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.top nav a{text-decoration:none}
+.top nav span{color:var(--muted);font-weight:500}
+main{max-width:860px;margin:0 auto;padding:28px 16px 48px}
+.hero h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2;margin:0 0 10px}
+.lede{font-size:1.12rem;color:var(--muted);margin:0 0 18px}
+.btn{display:inline-block;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);text-decoration:none;font-weight:600;margin:0 8px 8px 0}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.readme{margin-top:26px;border-top:1px solid var(--line);padding-top:8px;overflow-wrap:anywhere}
+.readme img{max-width:100%;height:auto}
+.readme h2{margin-top:2em;padding-bottom:.25em;border-bottom:1px solid var(--line)}
+.readme pre{background:var(--code);padding:12px 14px;border-radius:8px;overflow-x:auto;line-height:1.45}
+.readme code{background:var(--code);padding:.1em .35em;border-radius:4px;font-size:.9em}.readme pre code{padding:0;background:none}
+.readme table{border-collapse:collapse;display:block;overflow-x:auto;max-width:100%}
+.readme th,.readme td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+.readme blockquote{margin:0;padding:0 14px;border-left:4px solid var(--line);color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:18px 16px;text-align:center;color:var(--muted);font-size:.92rem}
+footer a{margin:0 6px}</style>
+</head>
+<body>
+<header class="top"><nav><a href="https://warboy176.github.io/">warboy176</a> <span>/ copy-trade-reality-check</span></nav><a class="btn" href="https://github.com/warboy176/copy-trade-reality-check">GitHub</a></header>
+<main>
+<section class="hero">
+<h1>Copy-Trade Reality Check</h1>
+<p class="lede">Free tool that tests the viral Grok copy-trading pitch with math. Screening a wallet past record does not predict future profit. Connects to no wallet, places no orders.</p>
+<p><a class="btn primary" href="https://github.com/warboy176/copy-trade-reality-check">View the source on GitHub</a><a class="btn" href="https://warboy176.github.io/">All warboy176 projects</a></p>
+</section>
+<article class="readme">
+<p>A free, open tool that tests the viral <strong>"Grok copy-trading"</strong> pitch with math instead of a highlight.</p>
+<p>A clip going around (ai.flow_lab, <em>"a Grok copy-trading system that follows 1 trader at a time"</em>) sells a bot that <strong>screens a wallet on its past record</strong> — win rate, 30-day profit, trade count, "consistency" — then copies it. Headline: <strong>81% win rate, 200 trades, 7.9% drawdown, $150 → $3,783 in 2 weeks</strong>, and <em>"comment COPY and I'll DM you the setup."</em></p>
+<p>This tool runs the actual claim through the numbers. No wallet connection, no exchange keys, no orders — it only simulates and does arithmetic.</p>
+<h2>Run it</h2>
+<pre><code>python3 copy_trade_reality_check.py
+</code></pre>
+<p>No dependencies, no API key, Python 3 standard library only. <code>--skill</code> sets the crowd's persistent-skill level (default 0 = the memecoin reality); <code>--runs</code> sets the sample size.</p>
+<h2>What it shows</h2>
+<ol>
+<li><strong>Survivorship.</strong> Screen the top 2% of a crowd by a <em>past</em> period, then watch them <em>forward</em>. When the crowd's returns are mostly luck — which memecoin copiers are — the screened "winners" <strong>revert to roughly zero</strong> going forward. Their dazzling past record was luck, and luck doesn't persist. Screening past winners does <strong>not</strong> buy you future winners. (Crank <code>--skill</code> up and you'll see screening only pays off if the wallets have real, persistent skill — which the accounts you can copy don't.)</li>
+<li><strong>Win rate ≠ profit.</strong> At an 81% win rate you break even only if your average <strong>loss</strong> stays under ~4.3× your average win. The clip never shows the average win or loss — the one pair of numbers that decides everything. With realistic memecoin losses (small scalp wins, the odd near-total rug), 81% wins is <strong>net negative</strong>.</li>
+<li><strong>Copy lag.</strong> You execute <em>after</em> the wallet. On the illiquid tokens these wallets trade, your copy buy fills higher and you exit later — in the best case you keep ~60% of the move, and on a real rug you're the <strong>exit liquidity</strong>.</li>
+</ol>
+<h2>What it is NOT</h2>
+<ul>
+<li><strong>Not a trading bot.</strong> It connects to no wallet, no exchange, no broker; it holds no keys and places no orders.</li>
+<li><strong>Not financial advice.</strong> Nothing here tells you to buy, sell, or copy anything.</li>
+<li><strong>Not a claim that nobody ever makes money copying.</strong> People get lucky. The honest point is narrower: screening a wallet's past record doesn't create an edge, and a hidden-loss-size win rate tells you nothing.</li>
+</ul>
+<h2>The honest limits</h2>
+<ul>
+<li>The survivorship and copy-lag results are <strong>models</strong>, with every assumption at the top of the source. They are built to be fair — the survivorship test <em>does</em> reward real skill when you tell it the crowd has some (<code>--skill</code>); the point is that the crowd you can copy doesn't.</li>
+<li>Returns are in abstract units / R-multiples (R = one average win), not dollars, so the logic is broker- and chain-agnostic.</li>
+<li>Real memecoin execution (MEV, failed txs, honeypots, liquidity pulls) is <em>worse</em> than the clean slippage modeled here, not better.</li>
+</ul>
+<h2>The actual takeaway</h2>
+<ul>
+<li><strong>Past wallet performance doesn't predict future wallet performance</strong> when the performance is mostly luck. "Screen the trader first" screens for luck.</li>
+<li><strong>A high win rate with an undisclosed win/loss size is the oldest tell in trading.</strong> Ask for the average win and average loss. They won't be in the DM.</li>
+<li><strong>"Grok" does nothing here.</strong> Checking a wallet's win rate and trade count is trivial arithmetic; the AI label is branding.</li>
+<li>The real product is the <strong>"comment COPY → DM"</strong> funnel — the free "setup" is the hook; the money is a paid bot, signals, or an affiliate link on the other side.</li>
+</ul>
+<p>Ask for the average win and average loss. Keep your $150.</p>
+<hr>
+<p>Built and released free by <strong>Warboy</strong> — no DM, no "comment COPY," no wall.
+More free rebuilds of what the "gurus" sell: https://github.com/warboy176 · https://www.patreon.com/warboy176</p>
+</article>
+</main>
+<footer><a href="https://github.com/warboy176/copy-trade-reality-check">warboy176/copy-trade-reality-check on GitHub</a>&middot;<a href="https://warboy176.github.io/">All projects</a>&middot;<a href="https://github.com/warboy176">GitHub profile</a></footer>
+</body>
+</html>
